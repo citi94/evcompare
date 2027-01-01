@@ -1,20 +1,20 @@
 {
-  "fuelUpdated": "2026-12-31T14:27:38.623Z",
+  "fuelUpdated": "2027-01-01T14:54:52.441Z",
   "fuelSources": [
     {
       "brand": "Asda",
       "stations": 790,
-      "updated": "2026-12-31T07:54:32.000Z"
+      "updated": "2027-01-01T11:00:00.000Z"
     },
     {
       "brand": "Esso",
       "stations": 197,
-      "updated": "2026-12-31T00:05:15.000Z"
+      "updated": "2027-01-01T00:05:17.000Z"
     },
     {
       "brand": "Morrisons",
       "stations": 1,
-      "updated": "2026-12-30T11:30:09.000Z"
+      "updated": "2026-12-31T11:30:12.000Z"
     }
   ],
   "fuel": {
@@ -43,7 +43,7 @@
       "stations": 643
     },
     "premiumDiesel": {
-      "average": 200.1,
+      "average": 200,
       "median": 200.9,
       "supermarket": 202.9,
       "motorway": null,
@@ -489,6 +489,11 @@
     },
     {
       "date": "2026-12-31",
+      "petrol": 147.4,
+      "diesel": 180.3
+    },
+    {
+      "date": "2027-01-01",
       "petrol": 147.4,
       "diesel": 180.3
     }
